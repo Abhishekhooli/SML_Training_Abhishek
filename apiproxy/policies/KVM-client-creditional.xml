@@ -17,4 +17,9 @@
             <Parameter>apikey</Parameter>
         </Key>
     </Get>
+    <Get assignTo="private.JWT_Sceret">
+        <Key>
+            <Parameter>JWT_Sceret</Parameter>
+        </Key>
+    </Get>
 </KeyValueMapOperations>

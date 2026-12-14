@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<APIProxy revision="16" name="SML_Training_Abhishek">
+<APIProxy revision="17" name="SML_Training_Abhishek">
     <Basepaths>/sml_training_abhishek</Basepaths>
     <ConfigurationVersion majorVersion="4" minorVersion="0"/>
-    <CreatedAt>1710229547339</CreatedAt>
+    <CreatedAt>1796465639689</CreatedAt>
     <CreatedBy>abhishek.hooli@shell.com</CreatedBy>
     <Description></Description>
     <DisplayName>SML-Training-Abhishek</DisplayName>
-    <LastModifiedAt>1782901571834</LastModifiedAt>
+    <LastModifiedAt>1796465639689</LastModifiedAt>
     <LastModifiedBy>abhishek.hooli@shell.com</LastModifiedBy>
-    <ManifestVersion>SHA-512:82da6ef6fb0879abab7245513f9f6d9d393c8484565a350e973b97f7773ec176ccb9a62b5940deb9202291609f313ac4ae584c673d27e1ef6722924aae4e7ad1:ap-northeast-1</ManifestVersion>
+    <ManifestVersion>SHA-512:ef52a85df084e03414f3412aa6daa0c41c6ac2e0ca26b67f9e4f7f6f0856bd9c5a6e8328ed6fac11b4e0ed4596b00e00ebc7ac9af4c300715ef1ebee74abe4ac:ap-northeast-1</ManifestVersion>
     <Policies>
+        <Policy>AM-JWT-Token</Policy>
         <Policy>AM-Set-Bearer-Token</Policy>
         <Policy>EV-Extract-Access-Token</Policy>
         <Policy>EV-Extract-Response</Policy>
+        <Policy>Generate-JWT</Policy>
         <Policy>JSON-to-XML</Policy>
         <Policy>KVM-client-creditional</Policy>
         <Policy>OAuth-v20</Policy>
@@ -25,8 +27,6 @@
         <Policy>XML-to-JSON</Policy>
     </Policies>
     <ProxyEndpoints>
-        <ProxyEndpoint>Hello</ProxyEndpoint>
-        <ProxyEndpoint>OAuth</ProxyEndpoint>
         <ProxyEndpoint>default</ProxyEndpoint>
     </ProxyEndpoints>
     <Resources/>

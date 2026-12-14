@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="AM-JWT-Token">
+    <DisplayName>AM-JWT-Token</DisplayName>
+    <Properties/>
+    <Add>
+        <Headers>
+            <Headers name="JWT_Sceret">{generated.jwt}</Headers>
+        </Headers>
+    </Add>
+</AssignMessage>

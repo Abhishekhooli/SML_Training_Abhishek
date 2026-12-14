@@ -25,15 +25,21 @@
             <Step>
                 <Name>AM-Set-Bearer-Token</Name>
             </Step>
+            <Step>
+                <Name>Generate-JWT</Name>
+            </Step>
+            <Step>
+                <Name>AM-JWT-Token</Name>
+            </Step>
         </Request>
         <Response/>
     </PreFlow>
     <Flows>
-        <Flow name="Hello">
+        <Flow name="posts">
             <Description/>
             <Request/>
             <Response/>
-            <Condition>(proxy.pathsuffix MatchesPath "/user") and (request.verb = "GET")</Condition>
+            <Condition>(proxy.pathsuffix MatchesPath "/posts") and (request.verb = "GET")</Condition>
         </Flow>
         <Flow name="HEAD">
             <Description/>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <ResponseCache async="false" continueOnError="false" enabled="true" name="Response-Cache">
-    <ExcludeErrorResponse>true</ExcludeErrorResponse>
     <DisplayName>Response Cache</DisplayName>
     <Properties/>
     <CacheKey>
@@ -11,7 +10,7 @@
     <ExpirySettings>
         <ExpiryDate/>
         <TimeOfDay/>
-        <TimeoutInSeconds ref="">3600</TimeoutInSeconds>
+        <TimeoutInSec ref="">3600</TimeoutInSec>
     </ExpirySettings>
     <SkipCacheLookup/>
     <SkipCachePopulation/>
